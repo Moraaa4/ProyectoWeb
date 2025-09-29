@@ -1,0 +1,155 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+:root {
+  --fondo: #1c1c1c;
+  --texto: #ecf0f1;
+  --primario: #d35400;
+  --secundario: #f39c12;
+  --tarjeta: #2c3e50;
+  --sombra: rgba(0, 0, 0, 0.3);
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: var(--fondo);
+  color: var(--texto);
+  line-height: 1.6;
+}
+
+/* Hero / Landing */
+.hero {
+  background: linear-gradient(135deg, var(--primario), var(--secundario));
+  color: var(--texto);
+  text-align: center;
+  padding: 6rem 2rem;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  text-shadow: 2px 2px var(--fondo);
+}
+
+.hero p {
+  font-size: 1.2rem;
+  max-width: 600px;
+  margin: 0 auto 2rem;
+}
+
+.btn {
+  display: inline-block;
+  background-color: var(--texto);
+  color: var(--primario);
+  padding: 0.8rem 1.6rem;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background-color: var(--secundario);
+  color: var(--fondo);
+  transform: translateY(-2px);
+}
+
+/* Features */
+.features {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  padding: 4rem 2rem;
+  background-color: var(--fondo);
+}
+
+.features div {
+  background-color: var(--tarjeta);
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px var(--sombra);
+  max-width: 300px;
+  text-align: center;
+}
+
+.features h3 {
+  margin-bottom: 1rem;
+  color: var(--secundario);
+}
+
+/* Grid de películas */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  padding: 3rem;
+}
+
+/* Tarjetas */
+.card {
+  background-color: var(--tarjeta);
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 12px var(--sombra);
+  transition: transform 0.3s ease;
+  color: var(--texto);
+}
+
+.card:hover {
+  transform: scale(1.02);
+}
+
+.card h3 {
+  margin-bottom: 0.5rem;
+  color: var(--secundario);
+}
+
+.card p {
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+}
+
+/* Detalles */
+.detalle {
+  max-width: 800px;
+  margin: 3rem auto;
+  background-color: var(--tarjeta);
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px var(--sombra);
+  color: var(--texto);
+}
+
+.detalle h2 {
+  margin-bottom: 1rem;
+  color: var(--secundario);
+}
+.poster {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px var(--sombra);
+  object-fit: cover;
+}
+.portada {
+  display: block;
+  width: 100%;
+  max-width: 280px;
+  height: auto;
+  margin: 0 auto 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px var(--sombra);
+  object-fit: contain;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 2rem;
+  background-color: var(--primario);
+  color: var(--texto);
+  font-size: 0.9rem;
+}
